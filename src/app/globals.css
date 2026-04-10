@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-secondary-fixed: #001a41;
+  --color-on-error-container: #ffdad6;
+  --color-tertiary-fixed: #ffdbcc;
+  --color-surface: #10141a;
+  --color-inverse-primary: #005bbf;
+  --color-surface-bright: #353940;
+  --color-tertiary: #ffb693;
+  --color-tertiary-fixed-dim: #ffb693;
+  --color-surface-container-highest: #31353c;
+  --color-on-secondary-container: #9fb5e6;
+  --color-secondary-fixed: #d8e2ff;
+  --color-on-tertiary-fixed-variant: #7a2f00;
+  --color-inverse-on-surface: #2d3137;
+  --color-on-surface: #dfe2eb;
+  --color-inverse-surface: #dfe2eb;
+  --color-surface-dim: #10141a;
+  --color-outline: #8c909f;
+  --color-surface-container-high: #262a31;
+  --color-secondary-fixed-dim: #b0c6f8;
+  --color-on-primary-container: #ebefff;
+  --color-surface-container: #1c2026;
+  --color-on-tertiary: #561f00;
+  --color-on-secondary: #183059;
+  --color-surface-container-lowest: #0a0e14;
+  --color-secondary-container: #304671;
+  --color-on-error: #690005;
+  --color-surface-tint: #acc7ff;
+  --color-primary-fixed: #d7e2ff;
+  --color-outline-variant: #424753;
+  --color-surface-container-low: #181c22;
+  --color-on-tertiary-container: #ffece5;
+  --color-on-secondary-fixed-variant: #304671;
+  --color-primary-fixed-dim: #acc7ff;
+  --color-primary-container: #0069da;
+  --color-on-primary: #002f68;
+  --color-error: #ffb4ab;
+  --color-primary: #acc7ff;
+  --color-tertiary-container: #b84b00;
+  --color-background: #10141a;
+  --color-on-primary-fixed-variant: #004492;
+  --color-secondary: #b0c6f8;
+  --color-on-surface-variant: #c2c6d6;
+  --color-on-primary-fixed: #001a40;
+  --color-surface-variant: #31353c;
+  --color-on-background: #dfe2eb;
+  --color-error-container: #93000a;
+  --color-on-tertiary-fixed: #351000;
+
+  --font-headline: Manrope, sans-serif;
+  --font-body: Inter, sans-serif;
+  --font-label: Inter, sans-serif;
+  --font-mono: JetBrains Mono, monospace;
+}
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .material-symbols-outlined-filled {
+    font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+  .glass-effect {
+    background: rgba(49, 53, 60, 0.7);
+    backdrop-filter: blur(20px);
+  }
+  .signature-gradient {
+    background: linear-gradient(135deg, #0069da 0%, #acc7ff 100%);
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
